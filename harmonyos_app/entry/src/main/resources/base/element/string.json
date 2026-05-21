@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "AI错题帮移动端"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "错题拍照、AI讲解与巩固练习"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "AI错题帮"
+    },
+    {
+      "name": "camera_permission_reason",
+      "value": "用于拍摄错题并进行OCR识别和题目区域检测"
+    }
+  ]
+}

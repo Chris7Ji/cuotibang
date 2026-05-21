@@ -1,0 +1,44 @@
+{
+  "name": "ai-wrong-question-book",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server.js",
+    "start": "node server.js",
+    "prod": "NODE_ENV=production node server.js",
+    "test": "npm run test:unit && npm run test:system && npm run test:functional && npm run test:performance",
+    "test:unit": "vitest run tests/unit --environment jsdom",
+    "test:system": "vitest run tests/system --environment node",
+    "test:functional": "playwright test",
+    "test:performance": "node scripts/performance-check.mjs"
+  },
+  "dependencies": {
+    "@alicloud/dysmsapi20170525": "^4.5.1",
+    "@alicloud/openapi-client": "^0.4.15",
+    "@capacitor/android": "^8.3.4",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "lucide-react": "^0.321.0",
+    "nodemailer": "^6.10.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tencentcloud-sdk-nodejs": "^4.1.235"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.3.4",
+    "@capacitor/core": "^8.3.4",
+    "@playwright/test": "^1.60.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/react": "^18.2.43",
+    "@types/react-dom": "^18.2.17",
+    "@vitejs/plugin-react": "^4.2.1",
+    "jsdom": "^25.0.1",
+    "vite": "^5.0.8",
+    "vitest": "^2.1.9"
+  }
+}
